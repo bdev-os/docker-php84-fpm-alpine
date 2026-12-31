@@ -9,10 +9,15 @@ RUN apk add --no-cache \
     git \
     curl \
     fcgi \
-    libpng-dev \
-    libxml2-dev \
     zip \
     unzip \
+    icu-libs \
+    libzip \
+    libpng \
+    libxml2 \
+    oniguruma \
+    libpng-dev \
+    libxml2-dev \
     icu-dev \
     oniguruma-dev \
     libzip-dev \
