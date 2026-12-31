@@ -1,4 +1,4 @@
-FROM php:8.4-fpm-alpine
+FROM php:8.6-fpm-alpine
 
 LABEL org.opencontainers.image.title="PHP 8.4 FPM Alpine Base" \
       org.opencontainers.image.description="Base PHP 8.4-FPM Alpine image with Composer 2 and OPcache" \
