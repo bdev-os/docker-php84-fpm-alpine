@@ -1,0 +1,45 @@
+name: Continuous Integration
+
+on:
+  pull_request:
+    branches:
+      - main
+  push:
+    branches:
+      - main
+
+jobs:
+  build-and-verify:
+    runs-on: ubuntu-latest
+    permissions:
+      contents: read
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Docker Buildx
+        uses: docker/setup-buildx-action@v3
+
+      - name: Build image without pushing
+        uses: docker/build-push-action@v6
+        with:
+          context: .
+          load: true
+          push: false
+          tags: bracodev/php84-fpm-alpine:ci-test
+
+      - name: Verify PHP version and required extensions
+        run: |
+          docker run --rm --entrypoint php bracodev/php84-fpm-alpine:ci-test -v
+          loaded_extensions="$(docker run --rm --entrypoint php bracodev/php84-fpm-alpine:ci-test -m)"
+          for required_extension in pdo_mysql mbstring exif pcntl bcmath gd intl zip "Zend OPcache"; do
+            echo "${loaded_extensions}" | grep -iqx "${required_extension}" || {
+              echo "Missing PHP extension: ${required_extension}"
+              exit 1
+            }
+          done
+
+      - name: Verify Composer and PHP-FPM configuration
+        run: |
+          docker run --rm --entrypoint composer bracodev/php84-fpm-alpine:ci-test --version
+          docker run --rm --entrypoint php-fpm bracodev/php84-fpm-alpine:ci-test -t
