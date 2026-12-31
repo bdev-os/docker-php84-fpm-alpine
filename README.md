@@ -1,17 +1,11 @@
 <div align="center">
-  <img src="https://raw.githubusercontent.com/bracodev/php84-fpm-alpine/main/docs/banner.svg" alt="bracodev/php84-fpm-alpine Banner" width="100%">
+  <img src="https://raw.githubusercontent.com/bdev-os/docker-php84-fpm-alpine/refs/heads/main/docs/baner.svg" alt="bracodev/php84-fpm-alpine Banner" width="100%">
+
+| [![Docker Version](https://img.shields.io/docker/v/bracodev/php84-fpm-alpine?sort=semver&label=version&logo=docker&logoColor=white&color=2496ED)](https://hub.docker.com/r/bracodev/php84-fpm-alpine) | [![Docker Pulls](https://img.shields.io/docker/pulls/bracodev/php84-fpm-alpine?logo=docker&logoColor=white&color=06B6D4)](https://hub.docker.com/r/bracodev/php84-fpm-alpine) | [![Image Size](https://img.shields.io/docker/image-size/bracodev/php84-fpm-alpine/latest?color=0D597F)](https://hub.docker.com/r/bracodev/php84-fpm-alpine/tags) | [![PHP 8.4](https://img.shields.io/badge/PHP-8.4-777BB4?logo=php&logoColor=white)](https://www.php.net/) | [![Alpine 3.21](https://img.shields.io/badge/Alpine-3.21-0D597F?logo=alpinelinux&logoColor=white)](https://alpinelinux.org/) | [![License: MIT](https://img.shields.io/badge/license-MIT-34D399)](https://github.com/bdev-os/docker-php84-fpm-alpine/blob/main/LICENSE) |
+| :---: | :---: | :---: | :---: | :---: | :---: |
 
   <p align="center">
-    <a href="https://hub.docker.com/r/bracodev/php84-fpm-alpine"><img src="https://img.shields.io/docker/v/bracodev/php84-fpm-alpine?sort=semver&label=version&logo=docker&logoColor=white&color=2496ED" alt="Docker Version"></a>
-    <a href="https://hub.docker.com/r/bracodev/php84-fpm-alpine"><img src="https://img.shields.io/docker/pulls/bracodev/php84-fpm-alpine?logo=docker&logoColor=white&color=06B6D4" alt="Docker Pulls"></a>
-    <a href="https://hub.docker.com/r/bracodev/php84-fpm-alpine/tags"><img src="https://img.shields.io/docker/image-size/bracodev/php84-fpm-alpine/latest?color=0D597F" alt="Image Size"></a>
-    <a href="https://www.php.net/"><img src="https://img.shields.io/badge/PHP-8.4-777BB4?logo=php&logoColor=white" alt="PHP 8.4"></a>
-    <a href="https://alpinelinux.org/"><img src="https://img.shields.io/badge/Alpine-3.21-0D597F?logo=alpinelinux&logoColor=white" alt="Alpine Linux"></a>
-    <a href="./LICENSE"><img src="https://img.shields.io/badge/license-MIT-34D399" alt="License: MIT"></a>
-  </p>
-
-  <p align="center">
-    <strong>English</strong> | <a href="./README.es.md">Español</a>
+    <strong>English</strong> | <a href="https://github.com/bdev-os/docker-php84-fpm-alpine/blob/main/README.es.md">Español</a>
   </p>
 
   <p align="center">
@@ -157,9 +151,9 @@ make verify
 
 ## 🔒 Security & Support
 
-- **Vulnerabilities:** Please refer to [SECURITY.md](./SECURITY.md) or contact `dev@braco.dev`.
-- **Contributing:** Guidelines are available in [CONTRIBUTING.md](./CONTRIBUTING.md).
-- **License:** Distributed under the **MIT License**. See [LICENSE](./LICENSE).
+- **Vulnerabilities:** Please refer to [SECURITY.md](https://github.com/bdev-os/docker-php84-fpm-alpine/blob/main/SECURITY.md) or contact `dev@braco.dev`.
+- **Contributing:** Guidelines are available in [CONTRIBUTING.md](https://github.com/bdev-os/docker-php84-fpm-alpine/blob/main/CONTRIBUTING.md).
+- **License:** Distributed under the **MIT License**. See [LICENSE](https://github.com/bdev-os/docker-php84-fpm-alpine/blob/main/LICENSE).
 
 <hr>
 
