@@ -1,0 +1,31 @@
+name: Sync Docker Hub README
+
+on:
+  push:
+    branches:
+      - main
+    paths:
+      - "README.md"
+  workflow_dispatch:
+
+concurrency:
+  group: dockerhub-readme-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  update-readme:
+    runs-on: ubuntu-latest
+    permissions:
+      contents: read
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v7
+
+      - name: Update Docker Hub description
+        uses: peter-evans/dockerhub-description@v4
+        with:
+          username: ${{ secrets.DOCKERHUB_USERNAME }}
+          password: ${{ secrets.DOCKERHUB_TOKEN }}
+          repository: ${{ secrets.DOCKERHUB_USERNAME }}/php84-fpm-alpine
+          short-description: Multi-arch PHP 8.4-FPM on Alpine Linux (amd64/arm64) with Composer 2, OPcache, and SLSA provenance.
+          readme-filepath: ./README.md
