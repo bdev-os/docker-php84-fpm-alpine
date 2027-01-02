@@ -1,23 +1,17 @@
-# PHP 8.4-FPM Alpine
+<div align="center">
+  <img src="https://raw.githubusercontent.com/bdev-os/docker-php84-fpm-alpine/refs/heads/main/docs/baner.svg" alt="bracodev/php84-fpm-alpine Banner" width="100%">
 
-[![Versión de la imagen Docker](https://img.shields.io/docker/v/bracodev/php84-fpm-alpine?sort=semver&label=version)](https://hub.docker.com/r/bracodev/php84-fpm-alpine)
-[![Descargas en Docker Hub](https://img.shields.io/docker/pulls/bracodev/php84-fpm-alpine)](https://hub.docker.com/r/bracodev/php84-fpm-alpine)
-[![Tamaño de la imagen](https://img.shields.io/docker/image-size/bracodev/php84-fpm-alpine/latest)](https://hub.docker.com/r/bracodev/php84-fpm-alpine/tags)
-[![PHP 8.4](https://img.shields.io/badge/PHP-8.4-777BB4?logo=php&logoColor=white)](https://www.php.net/)
-[![Alpine Linux](https://img.shields.io/badge/Alpine-Linux-0D597F?logo=alpinelinux&logoColor=white)](https://alpinelinux.org/)
-[![Licencia: MIT](https://img.shields.io/badge/license-MIT-34d399)](./LICENSE)
+| [![Docker Version](https://img.shields.io/docker/v/bracodev/php84-fpm-alpine?sort=semver&label=version&logo=docker&logoColor=white&color=2496ED)](https://hub.docker.com/r/bracodev/php84-fpm-alpine) | [![Docker Pulls](https://img.shields.io/docker/pulls/bracodev/php84-fpm-alpine?logo=docker&logoColor=white&color=06B6D4)](https://hub.docker.com/r/bracodev/php84-fpm-alpine) | [![Image Size](https://img.shields.io/docker/image-size/bracodev/php84-fpm-alpine/latest?color=0D597F)](https://hub.docker.com/r/bracodev/php84-fpm-alpine/tags) | [![PHP 8.4](https://img.shields.io/badge/PHP-8.4-777BB4?logo=php&logoColor=white)](https://www.php.net/) | [![Alpine 3.21](https://img.shields.io/badge/Alpine-3.21-0D597F?logo=alpinelinux&logoColor=white)](https://alpinelinux.org/) | [![License: MIT](https://img.shields.io/badge/license-MIT-34D399)](https://github.com/bdev-os/docker-php84-fpm-alpine/blob/main/LICENSE) |
+| :---: | :---: | :---: | :---: | :---: | :---: |
 
-**Español** | [English](./README.md)
+  <p align="center">
+    <strong>Español</strong> | <a href="https://github.com/bdev-os/docker-php84-fpm-alpine/blob/main/README.md">Inglés</a>
+  </p>
 
-Imagen base ligera de **PHP 8.4-FPM sobre Alpine Linux** diseñada para APIs, microservicios y aplicaciones Laravel. Incluye Composer 2, extensiones compiladas listas para producción, configuración inicial de OPcache, un `entrypoint` flexible y un `HEALTHCHECK` integrado sobre FastCGI.
-
-## Etiquetas y arquitecturas soportadas
-
-| Etiqueta | Descripción | Arquitecturas |
-| --- | --- | --- |
-| `latest` | Última versión estable publicada desde la rama principal | `linux/amd64`, `linux/arm64` |
-| `8.4` | Última revisión de la serie PHP 8.4 | `linux/amd64`, `linux/arm64` |
-| `8.4.0` | Versión inmutable fijada por etiqueta semántica | `linux/amd64`, `linux/arm64` |
+  <p align="center">
+    Imagen base ligera y lista para producción de <strong>PHP 8.4-FPM sobre Alpine Linux</strong>, optimizada para API, microservicios y aplicaciones Laravel. Incluye soporte multiarquitectura (<code>amd64</code> / <code>arm64</code>), Composer v2, configuraciones predeterminadas de OPcache optimizadas, comprobaciones de estado (health checks) para FastCGI y procedencia SLSA v1.
+  </p>
+</div>
 
 ## Qué incluye
 
