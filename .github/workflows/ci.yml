@@ -4,9 +4,25 @@ on:
   pull_request:
     branches:
       - main
+    paths-ignore:
+      - "**.md"
+      - "docs/**"
+      - "release/**"
+      - "LICENSE"
+      - ".editorconfig"
   push:
     branches:
       - main
+    paths-ignore:
+      - "**.md"
+      - "docs/**"
+      - "release/**"
+      - "LICENSE"
+      - ".editorconfig"
+
+concurrency:
+  group: ci-${{ github.workflow }}-${{ github.ref }}
+  cancel-in-progress: true
 
 jobs:
   build-and-verify:
@@ -27,6 +43,8 @@ jobs:
           load: true
           push: false
           tags: bracodev/php84-fpm-alpine:ci-test
+          cache-from: type=gha,scope=ci-amd64
+          cache-to: type=gha,mode=max,scope=ci-amd64
 
       - name: Verify PHP version and required extensions
         run: |
